@@ -3,7 +3,7 @@
 module StripeCLI
   # constants describing the upstream stripe/stripe-cli project
   module Upstream
-    VERSION = "1.56.2"
+    VERSION = "1.56.3"
 
     # rubygems platform name => upstream release filename
     NATIVE_PLATFORMS = {
